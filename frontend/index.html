@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmark Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Bookmark Manager</h1>
+            <button class="theme-toggle" id="themeToggle">🌙 Dark Mode</button>
+        </header>
+
+        <div class="add-bookmark-form">
+            <div class="error-message" id="errorMessage"></div>
+            <form id="bookmarkForm">
+                <div class="form-group">
+                    <label for="bookmarkTitle">Title</label>
+                    <input type="text" id="bookmarkTitle" placeholder="Enter bookmark title">
+                </div>
+                <div class="form-group">
+                    <label for="bookmarkUrl">URL</label>
+                    <input type="text" id="bookmarkUrl" placeholder="https://example.com">
+                </div>
+                <button type="submit" class="btn btn-primary">Add Bookmark</button>
+            </form>
+        </div>
+
+        <div id="bookmarksList" class="bookmarks-list"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
